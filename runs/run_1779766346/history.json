@@ -1,0 +1,13 @@
+{
+  "train_losses": [
+    2.254327864260287
+  ],
+  "train_accuracies": [
+    0.433243201391117
+  ],
+  "val_losses": [],
+  "val_accuracies": [],
+  "steps": [
+    37
+  ]
+}
